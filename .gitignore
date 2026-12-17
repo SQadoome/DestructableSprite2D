@@ -3,4 +3,5 @@
 *.uid
 
 .godot
+.editorconfig
 
