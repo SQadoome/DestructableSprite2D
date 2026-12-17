@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dwv368i8h3pp4"]
+
+[ext_resource type="Shader" uid="uid://bjfq5gl07sutc" path="res://src/hide_shader.gdshader" id="1_6ujwn"]
+[ext_resource type="Script" uid="uid://gyxu2ubt403c" path="res://src/destructable_sprite_2d.gd" id="2_6ujwn"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6ujwn"]
+shader = ExtResource("1_6ujwn")
+
+[node name="DestructableSprite2D" type="Sprite2D" unique_id=2035169651]
+material = SubResource("ShaderMaterial_6ujwn")
+script = ExtResource("2_6ujwn")

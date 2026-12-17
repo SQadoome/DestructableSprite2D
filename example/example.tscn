@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://x76rc8jfddsx"]
+
+[ext_resource type="Script" uid="uid://bxbtid66nb2jn" path="res://example/example.gd" id="1_pjyox"]
+[ext_resource type="PackedScene" uid="uid://dwv368i8h3pp4" path="res://src/destructable_sprite_2d.tscn" id="2_8clr1"]
+[ext_resource type="Texture2D" uid="uid://c3yeyu2nghgnj" path="res://example/example_image.jpg" id="3_8clr1"]
+
+[node name="Example" type="Node2D" unique_id=72634040 node_paths=PackedStringArray("sprites")]
+script = ExtResource("1_pjyox")
+sprites = [NodePath("DestructableSprite2D"), NodePath("DestructableSprite2D2"), NodePath("DestructableSprite2D3"), NodePath("DestructableSprite2D4")]
+
+[node name="DestructableSprite2D" parent="." unique_id=2035169651 instance=ExtResource("2_8clr1")]
+position = Vector2(289, 288)
+texture = ExtResource("3_8clr1")
+
+[node name="DestructableSprite2D2" parent="." unique_id=798156603 instance=ExtResource("2_8clr1")]
+position = Vector2(1597, 303)
+texture = ExtResource("3_8clr1")
+pixels_per_byte = 4
+
+[node name="DestructableSprite2D3" parent="." unique_id=1104146692 instance=ExtResource("2_8clr1")]
+position = Vector2(278, 804)
+texture = ExtResource("3_8clr1")
+pixels_per_byte = 8
+
+[node name="DestructableSprite2D4" parent="." unique_id=1259980543 instance=ExtResource("2_8clr1")]
+position = Vector2(1592, 809)
+texture = ExtResource("3_8clr1")
+pixels_per_byte = 16
